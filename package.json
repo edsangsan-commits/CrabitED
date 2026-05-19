@@ -1,0 +1,11 @@
+{
+  "name": "clemo-api",
+  "version": "1.0.0",
+  "main": "clemo-api.js",
+  "scripts": {
+    "start": "node clemo-api.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
